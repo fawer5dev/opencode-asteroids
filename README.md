@@ -37,9 +37,11 @@ Luego visita `http://localhost:3000`.
 | Grande    | 20     |
 | Mediano   | 50     |
 | Pequeño   | 100    |
+| Estrella fugaz | 200 |
 
 ## Características
 
 - 3 vidas con invencibilidad temporal al reaparecer (parpadeo)
 - Asteroides se parten en fragmentos más pequeños al ser destruidos
 - Partículas de explosión al destruir asteroides
+- Estrella fugaz: asteroide dorado que cruza la pantalla a gran velocidad, deja una estela de partículas y se desvanece a los 5 s; no se divide al dispararle y vale 200 puntos
